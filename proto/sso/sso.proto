@@ -24,7 +24,7 @@ message LoginRequest {
   string password = 2;
   int64 app_id = 3;
 }
-
+//
 message LoginResponse {
   string token = 1;
 }
